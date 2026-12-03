@@ -11,7 +11,7 @@ test('Netlify function paths map to the existing API routes', () => {
 
 test('Netlify handler forwards requests to the REST API', async () => {
   const response = await handler({
-    path: '/.netlify/functions/api/system/status',
+    path: '/.netlify/functions/api/health',
     httpMethod: 'GET',
     headers: { host: 'example.netlify.app' },
     queryStringParameters: {},

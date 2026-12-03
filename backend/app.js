@@ -48,6 +48,10 @@ export const createBackendApp = async ({ enableSockets = true } = {}) => {
   app.use(express.json({ limit: '5mb' }));
   app.use(express.urlencoded({ extended: true, limit: '5mb' }));
 
+  app.get('/api/health', (req, res) => {
+    res.json({ ok: true });
+  });
+
   // Health & System Configuration Status (never exposes secrets)
   app.get('/api/system/status', (req, res) => {
     res.json({
