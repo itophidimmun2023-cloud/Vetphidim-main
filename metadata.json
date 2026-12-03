@@ -1,0 +1,6 @@
+{
+  "name": "Phidim Municipality AI Service Management System",
+  "description": "Digital artificial insemination service management platform connecting livestock farmers with authorized technicians in Phidim Municipality, Nepal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
